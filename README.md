@@ -7,6 +7,10 @@
 
 A sophisticated Instagram brute force tool designed for security researchers and penetration testers to test account security.
 
+```
+
+```markdown
+
 ## Features
 
 - Dynamic session management with automatic cookie extraction
@@ -16,9 +20,11 @@ A sophisticated Instagram brute force tool designed for security researchers and
 - Results export with timestamps
 - Modular and extensible architecture
 
+```
+
 ## Project Structure
 
-```
+```markdown
 BrUtEr/
 ├── main.py                # Main executable
 ├── config.py              # Configuration settings
@@ -39,6 +45,7 @@ BrUtEr/
 - pip (Python package manager)
 
 ### Step-by-Step Installation
+
 
 1. **Clone the Repository**
    ```bash
@@ -278,16 +285,3 @@ This project is for educational purposes only. Use responsibly and ethically.
 
 **Remember**: Always obtain proper authorization before testing and respect platform terms of service.
 ```
-
-This README provides:
-
-- Clear, step-by-step installation instructions
-- Comprehensive usage examples
-- Technical implementation details
-- Legal disclaimers and ethical guidelines
-- Clean, professional formatting without emojis
-- ADHD-friendly structure with clear sections
-- Proper credit to the developer with contact links
-- Troubleshooting and error handling guidance
-
-The documentation is structured to be easily scannable while providing all necessary information for both beginners and advanced users.
